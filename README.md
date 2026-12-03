@@ -4,7 +4,7 @@ Procesamiento de registros de actimetría de ~2 semanas para describir el **patr
 
 > ⚠️ **Los datos de este repositorio son un ejemplo** Se eliminaron y modificaron datos por confidencialidad.
 
-![Perfil de actividad pre vs post](Figures/actividad_pre_vs_post.png)
+![Perfil de actividad pre vs post](../Figures/actividad_pre_vs_post.png)
 
 ## Objetivo
 
